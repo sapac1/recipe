@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daily Pulse Recipes</title>
+  <meta name="description" content="Latest recipes, trending dishes, and quick picks — compliant-ready for Google & Microsoft ads." />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script src="/assets/consent.js"></script>
+  <!-- Google tag (gtag.js) placeholder: replace with your ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || []; function gtag(){
+      dataLayer.push(arguments);
+    } gtag('js', new Date()); gtag('config', 'G-XXXXXXX');
+  </script>
+  <!-- Microsoft UET placeholder: replace with your tag ID -->
+  <script>(function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"UET-XXXXXXX"};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!="loaded"&&s!="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,'script','https://bat.bing.com/bat.js','uetq');</script>
+</head>
+<body>  <header>
+    <div class="brand"><div class="logo" aria-hidden="true">DP</div><h1>Daily Pulse Recipes</h1></div>
+    <form class="search" role="search" aria-label="Search recipes" onsubmit="event.preventDefault();filterRecipes();">
+      <input id="q" type="search" placeholder="Search recipes..." />
+      <button type="submit" title="Search">Search</button>
+    </form>
+  </header>
+  <main>
+    <section id="latest" class="section" aria-labelledby="latest-title">
+      <h2 id="latest-title">Latest recipes</h2>
+      <div class="grid" id="latest-grid"></div>
+      <div class="ad-box" role="complementary" aria-label="Ad slot placeholder">
+        <!-- Example AdSense unit; replace client/slot with real values -->
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-0000000000000000" data-ad-slot="0000000000" data-ad-format="auto"></ins>
+      </div>
+    </section>
+    <section id="trending" class="section" aria-labelledby="trending-title">
+      <h2 id="trending-title">Trending now</h2>
+      <div class="grid" id="trending-grid"></div>
+    </section>
+    <section id="quick-picks" class="section" aria-labelledby="quick-title">
+      <h2 id="quick-title">Quick picks</h2>
+      <div class="grid" id="quick-grid"></div>
+    </section>
+  </main>
+  <script src="/assets/app.js"></script>
+  <footer>
+    <p>© Daily Pulse Recipes — All rights reserved.</p>
+    <nav>
+      <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/cookies.html">Cookies</a> · <a href="/terms.html">Terms</a>
+    </nav>
+  </footer>
+  </body>
+</html>
